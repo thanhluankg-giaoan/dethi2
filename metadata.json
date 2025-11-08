@@ -1,0 +1,5 @@
+{
+  "name": "ĐỀ THI HOÀN CHỈNH",
+  "description": "Một ứng dụng web sử dụng AI để tự động tạo ma trận đề thi và đề thi mẫu dựa trên các thông số đầu vào như môn học, lớp, mạch kiến thức và mức độ câu hỏi.",
+  "requestFramePermissions": []
+}
